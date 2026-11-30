@@ -1,11 +1,11 @@
-# **_Smartphone Sales Data Analysis Using Python**_
+# **📱Smartphone Sales Data Analysis Using Python**
 
-## Project Overview
+## 📌Project Overview
 
 The Smartphone Sales Data Analysis project focuses on analysing smartphone brands, models, specifications, customer ratings, original prices, selling prices, and discounts using Python. The main objective of this project is to clean and preprocess the raw smartphone dataset, explore different product and pricing patterns, compare smartphone brands, and identify meaningful insights through data analysis and visualisation.
 This project demonstrates the application of Python libraries for data cleaning, data manipulation, exploratory data analysis (EDA), and visualisation.
 
-## Project Objectives
+## 🎯Project Objectives
 .To understand and explore the smartphone dataset.
 .To identify and remove duplicate records.
 .To standardise categorical columns and maintain data consistency.
@@ -16,7 +16,7 @@ This project demonstrates the application of Python libraries for data cleaning,
 .To create meaningful visualisations to identify trends and relationships.
 .To extract key findings and insights from the analysis.
 
-## Technologies and Libraries Used
+##🛠️ Technologies and Libraries Used
 
 Python – Programming language used for data analysis.
 
@@ -80,7 +80,7 @@ Exported the cleaned dataset into CSV format as Cleaned_Smartphone_Sales_Data.cs
 
 Performed data visualisation using Matplotlib, Seaborn, and Plotly to identify patterns, trends, and relationships.
 
-## Data Visualisations
+## 📊Data Visualisations
 
 The project includes the following visualisations:
 
@@ -104,7 +104,19 @@ The project includes the following visualisations:
 
 ### 10. Discount Percentage Distribution – KDE Plot
 
-## Recommendations
+## 🔍 Key Findings and Insights
+
+* Samsung has the highest number of smartphone listings in the dataset, followed by Realme.
+
+* Most smartphones are concentrated in the selling price range of approximately ₹8,000–₹15,000.
+
+* Apple has the highest average selling price in the brand-wise comparison, while Gionee has the lowest.
+
+* Original Price and Selling Price show a very strong positive correlation of 0.99.
+
+* Smartphones with 8 GB RAM show a relatively high median selling price compared with several other RAM categories.
+
+##💡 Recommendations
 
 * Customers should compare smartphone prices, specifications, and ratings before purchasing.
 
